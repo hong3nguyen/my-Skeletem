@@ -100,17 +100,19 @@
 &kp LEFT    &kp DOWN              &mkp LCLK       &kp UP            &kp RIGHT                                     &mmv MOVE_LEFT       &mmv MOVE_UP       &mkp RCLK        &mmv MOVE_DOWN      &mmv MOVE_RIGHT
             >;
 
-            sensor-bindings = <&Scroll_D_U>, <&inc_dec_kp DELETE BACKSPACE>;
+            sensor-bindings =
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>,
+                <&inc_dec_kp DELETE BACKSPACE>;
         };
 
         one {
             display-name = "Lower Layer";
             bindings = <
-            &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5      &kp NUMBER_6  &kp NUMBER_7  &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0
-&trans      &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4      &trans        &trans        &trans        &trans        &trans        &trans
-&bt BT_CLR  &kp LC(Z)     &kp LC(X)     &kp LC(C)     &kp LC(V)     &kp LC(B)         &trans        &trans        &trans        &trans        &trans        &trans
-                                        &trans        &trans        &trans            &trans        &trans        &trans
-&trans      &trans        &trans        &trans        &trans                                        &trans        &trans        &trans        &trans        &trans
+            &kp NUMBER_1  &kp NUMBER_2  &kp NUMBER_3  &kp NUMBER_4  &kp NUMBER_5      &kp NUMBER_6     &kp NUMBER_7    &kp NUMBER_8  &kp NUMBER_9  &kp NUMBER_0
+&trans      &bt BT_SEL 0  &bt BT_SEL 1  &bt BT_SEL 2  &bt BT_SEL 3  &bt BT_SEL 4      &kp LEFT         &kp DOWN        &kp UP_ARROW  &kp RIGHT     &trans          &trans
+&bt BT_CLR  &kp LC(Z)     &kp LC(X)     &kp LC(C)     &kp LC(V)     &kp LC(B)         &kp PRINTSCREEN  &trans          &trans        &trans        &trans          &trans
+                                        &trans        &trans        &trans            &trans           &trans          &trans
+&trans      &trans        &trans        &trans        &trans                                           &mmv MOVE_LEFT  &mmv MOVE_UP  &trans        &mmv MOVE_DOWN  &mmv MOVE_RIGHT
             >;
 
             sensor-bindings = <&Scroll_U_D>, <&Scroll_LR>;
@@ -128,7 +130,7 @@
 
             sensor-bindings =
                 <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>,
-                <&Scroll_RL>;
+                <&inc_dec_kp C_AC_ZOOM_IN C_AC_ZOOM_OUT>;
         };
 
         three {
