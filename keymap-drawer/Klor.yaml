@@ -139,7 +139,7 @@ layers:
   - '~'
   - {t: '$$mdi:transfer$$', type: trans}
   - {type: held}
-  - '&mkp MB1'
+  - $$mdi:mouse-left-click-outline$$
   - $$mdi:mouse-right-click-outline$$
   - {type: held alternate}
   - {t: '$$mdi:transfer$$', type: trans}
