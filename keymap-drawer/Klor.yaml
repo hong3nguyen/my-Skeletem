@@ -12,16 +12,16 @@ layers:
   - O
   - P
   - {t: '$$mdi:transfer$$', type: trans}
-  - {t: 'Sft+$$mdi:apple-keyboard-command$$', h: (A)}
-  - {t: '$$mdi:apple-keyboard-option$$', h: S}
-  - {t: '$$mdi:apple-keyboard-shift$$', h: D}
-  - {t: '$$mdi:apple-keyboard-control$$', h: F}
+  - {t: Sft+A, h: (LEFT GUI)}
+  - {t: S, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: D, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: F, h: '$$mdi:apple-keyboard-control$$'}
   - G
   - H
-  - {t: '$$mdi:apple-keyboard-control$$', h: J}
-  - {t: '$$mdi:apple-keyboard-shift$$', h: K}
-  - {t: '$$mdi:apple-keyboard-option$$', h: L}
-  - {t: RIGHT WIN, h: ;}
+  - {t: J, h: '$$mdi:apple-keyboard-control$$'}
+  - {t: K, h: '$$mdi:apple-keyboard-shift$$'}
+  - {t: L, h: '$$mdi:apple-keyboard-option$$'}
+  - {t: ;, h: RIGHT WIN, s: ':'}
   - {t: '$$mdi:transfer$$', type: trans}
   - $$mdi:keyboard-esc$$
   - Z
