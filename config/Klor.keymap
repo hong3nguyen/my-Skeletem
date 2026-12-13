@@ -121,11 +121,11 @@
         two {
             display-name = "Raise Layer";
             bindings = <
-        &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp LG(NUMBER_5)      &kp CARET       &kp AMPERSAND  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp GRAVE
-&trans  &trans            &trans            &trans            &trans            &trans                &kp MINUS       &kp EQUAL      &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp NON_US_BACKSLASH  &trans
-&trans  &trans            &trans            &trans            &trans            &trans                &kp UNDERSCORE  &kp PLUS       &kp LEFT_BRACE        &kp RBRC               &kp PIPE              &kp TILDE
-                                            &trans            &trans            &mkp LCLK             &mkp RCLK       &trans         &trans
-&trans  &trans            &trans            &trans            &trans                                                  &trans         &trans                &trans                 &trans                &trans
+            &kp LG(NUMBER_1)  &kp LG(NUMBER_2)  &kp LG(NUMBER_3)  &kp LG(NUMBER_4)  &kp LG(NUMBER_5)      &kp CARET       &kp AMPERSAND  &kp LEFT_PARENTHESIS  &kp RIGHT_PARENTHESIS  &kp GRAVE
+&trans      &trans            &trans            &trans            &trans            &trans                &kp MINUS       &kp EQUAL      &kp LEFT_BRACKET      &kp RIGHT_BRACKET      &kp NON_US_BACKSLASH  &trans
+&kp ESCAPE  &trans            &trans            &trans            &trans            &trans                &kp UNDERSCORE  &kp PLUS       &kp LEFT_BRACE        &kp RBRC               &kp PIPE              &kp TILDE
+                                                &trans            &trans            &mkp LCLK             &mkp RCLK       &trans         &trans
+&trans      &trans            &trans            &trans            &trans                                                  &trans         &trans                &trans                 &trans                &trans
             >;
 
             sensor-bindings =
