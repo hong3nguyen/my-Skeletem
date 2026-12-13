@@ -126,7 +126,9 @@
 &trans  &trans  &trans  &trans  &trans                      &trans  &trans  &trans  &trans  &trans
             >;
 
-            sensor-bindings = <&Scroll_D_U>, <&Scroll_RL>;
+            sensor-bindings =
+                <&inc_dec_kp C_VOLUME_UP C_VOLUME_DOWN>,
+                <&Scroll_RL>;
         };
 
         three {
