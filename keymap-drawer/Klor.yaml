@@ -34,7 +34,7 @@ layers:
   - {t: ',', s: <}
   - {t: ., s: '>'}
   - {t: /, s: '?'}
-  - '"'
+  - {t: '''', s: '"'}
   - {t: '$$mdi:keyboard-tab$$', h: Raise Layer}
   - {t: '$$mdi:keyboard-space$$', h: Lower Layer}
   - $$mdi:mouse-left-click-outline$$
