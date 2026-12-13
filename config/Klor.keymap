@@ -106,7 +106,7 @@
             >;
 
             sensor-bindings =
-                <&inc_dec_kp (LG(L)) LG(H)>,
+                <&inc_dec_kp (LG(PAGE_UP)) LG(PAGE_DOWN)>,
                 <&inc_dec_kp DELETE BACKSPACE>;
         };
 
