@@ -89,20 +89,20 @@
     keymap {
         compatible = "zmk,keymap";
 
-        default_layer {
+        zero {
             display-name = "Default Layer";
             bindings = <
             &kp Q                 &kp W           &kp E             &kp R               &kp T          &kp Y       &kp U                &kp I              &kp O            &kp P
 &trans      &mt (A) LS(LEFT_GUI)  &mt S LEFT_ALT  &mt D LEFT_SHIFT  &mt F LEFT_CONTROL  &kp G          &kp H       &mt J RIGHT_CONTROL  &mt K RIGHT_SHIFT  &mt L RIGHT_ALT  &mt SEMI RIGHT_WIN  &trans
 &kp ESCAPE  &kp Z                 &kp X           &kp C             &kp V               &kp B          &kp N       &kp M                &kp COMMA          &kp DOT          &kp FSLH            &kp DOUBLE_QUOTES
-                                                  &kp LCTRL         &kp LALT            &kp SPACE      &kp ESCAPE  &lt 2 ENTER          &kp LCTRL
+                                                  &kp LCTRL         &kp LALT            &kp SPACE      &kp ESCAPE  &lt 2 ENTER          &lt 3 ESCAPE
 &kp LEFT    &kp DOWN              &mkp LCLK       &kp UP            &kp RIGHT                                      &mmv MOVE_LEFT       &mmv MOVE_UP       &mkp RCLK        &mmv MOVE_DOWN      &mmv MOVE_RIGHT
             >;
 
             sensor-bindings = <&Scroll_D_U>, <&inc_dec_kp DELETE BACKSPACE>;
         };
 
-        lower_layer {
+        one {
             display-name = "Lower Layer";
             bindings = <
         &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
@@ -117,7 +117,7 @@
                 <&inc_dec_kp RIGHT LEFT>;
         };
 
-        raise_layer {
+        two {
             display-name = "Raise Layer";
             bindings = <
         &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
@@ -130,7 +130,7 @@
             sensor-bindings = <&Scroll_D_U>, <&Scroll_RL>;
         };
 
-        FN {
+        three {
             bindings = <
         &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans
 &trans  &trans  &trans  &trans  &trans  &trans      &trans  &trans  &trans  &trans  &trans  &trans
